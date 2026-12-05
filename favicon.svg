@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <style>
+    :root { color-scheme: light dark; }
+    .halka { stroke: #13221D; }
+    .breve { stroke: #145943; }
+    @media (prefers-color-scheme: dark) { .halka { stroke: #EFF3F1; } .breve { stroke: #7AD3B4; } }
+  </style>
+  <path class="breve" d="M11.5 2.6a4.5 4.5 0 0 0 9 0" stroke-width="3"/>
+  <ellipse class="halka" cx="16" cy="21.2" rx="8.4" ry="8.6" stroke-width="3.6"/>
+</svg>
