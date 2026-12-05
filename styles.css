@@ -263,7 +263,7 @@ a { color: inherit; }
   align-items: center;
   padding: clamp(1.5rem, 3vw, 3rem) 0;
 }
-.kaydir .acilis-izgara { width: 100%; }
+.kaydir .acilis-izgara { width: min(100% - 2.5rem, 76rem); } /* .kap genişliği: sabitlenen sahnede de ortalı ve kenar boşluklu kalsın */
 .kaydir .acilis-metin { translate: 0 calc(var(--p, 0) * -28px); }
 .kaydir .kayit { translate: 0 calc(var(--p, 0) * -46px); }
 .kaydir .kare {
@@ -304,7 +304,8 @@ a { color: inherit; }
 .kayit {
   position: absolute;
   z-index: 1;
-  right: clamp(-2.5rem, -3vw, -1rem);
+  /* Fotoğrafın dışına sarkar ama sayfa kenar boşluğunu asla aşmaz (dar ekranda kesilmesin) */
+  right: max(clamp(-2.5rem, -3vw, -1rem), calc((min(100vw - 2.5rem, 76rem) - 100vw) / 2 + 1.25rem));
   bottom: 0;
   width: min(19rem, 58%);
   padding: 1.5rem 1.75rem 1.6rem;
